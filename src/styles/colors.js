@@ -1,0 +1,17 @@
+export const colors = {
+  kokushoku: '#171213',
+  eclipse: '#3D3637',
+  youngNight: '#242323',
+  mechriteRed: '#A11A17',
+  ravine: '#D2CEC7',
+  primary: '#A11A17',
+  primaryDark: '#171213',
+  secondary: '#3D3637',
+  background: '#242323',
+  surface: '#3D3637',
+  text: '#D2CEC7',
+  muted: '#B5ADA8',
+  border: '#625858',
+  danger: '#A11A17',
+  success: '#D2CEC7',
+};
